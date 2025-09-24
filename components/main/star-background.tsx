@@ -20,17 +20,15 @@ export const StarBackground = (props: PointsProps) => {
   });
 
   return (
-    <group rotation={[0, 0, Math.PI / 4]}>
-      <Points ref={ref} stride={3} positions={sphere} frustumCulled {...props}>
-        <PointMaterial
-          transparent
-          color="#fff"
-          size={0.002}
-          sizeAttenuation
-          depthWrite={false}
-        />
-      </Points>
-    </group>
+    <Points ref={ref} stride={3} positions={sphere} frustumCulled rotation={[0, 0, Math.PI / 4]} {...props}>
+      <PointMaterial
+        transparent
+        color="#fff"
+        size={0.002}
+        sizeAttenuation
+        depthWrite={false}
+      />
+    </Points>
   );
 };
 
