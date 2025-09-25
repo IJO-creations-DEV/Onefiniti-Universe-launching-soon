@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 // Pass isVisible={false} to hide Footer
-export const Footer = ({ isVisible = true }: { isVisible?: boolean }) => {
+export const Footer = ({ isVisible = false }: { isVisible?: boolean }) => {
   if (!isVisible) return null; // nothing renders
 
   return (
